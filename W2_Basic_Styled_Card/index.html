@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>W2 — Basic Styled Card</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: linear-gradient(135deg, #a1c4fd, #c2e9fb); 
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .card {
+      background: linear-gradient(180deg, #ffffff, #f7f9ff); 
+      width: 400px;              
+      padding: 25px 30px;
+      border-radius: 12px;
+      border: 1px solid #d0e0ff; 
+      text-align: center;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    h2 {
+      color: #004aad; 
+      font-size: 1.4rem;
+      margin-bottom: 12px;
+      font-weight: 600;
+    }
+
+    p {
+      color: #333;
+      font-size: 0.95rem;
+      line-height: 1.6;
+      text-align: justify;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="card">
+    <h2>Styled Card</h2>
+    <p>
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin commodo
+      justo ac tellus porttitor, vel gravida ex luctus. Aenean at sapien ac
+      tortor vestibulum malesuada in vel purus.
+    </p>
+  </div>
+</body>
+</html>

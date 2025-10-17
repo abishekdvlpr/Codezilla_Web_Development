@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>W3 — Codezilla Image and Link Page</title>
+
+  <style>
+    :root {
+      --bg: #0b0b0c;
+      --card: #141519;
+      --edge: #1f2228;
+      --text: #f3f4f6;
+      --muted: #a0a5b3;
+      --accent: #ff6a00;
+      --accent-dark: #e85a00;
+      --radius: 14px;
+      --shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Poppins", Arial, sans-serif;
+      background: linear-gradient(135deg, #0b0b0c, #151515);
+      color: var(--text);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 24px;
+    }
+
+    .container {
+      background: var(--card);
+      border: 1px solid var(--edge);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      width: 420px;
+      max-width: 90%;
+      text-align: center;
+      padding: 26px 26px 28px;
+    }
+
+    h1 {
+      color: var(--accent);
+      font-size: 1.6rem;
+      margin-bottom: 14px;
+      letter-spacing: 0.5px;
+    }
+
+    p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      line-height: 1.6;
+      margin-bottom: 20px;
+      text-align: justify;
+    }
+
+    img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      margin-bottom: 20px;
+      border: 1px solid var(--edge);
+    }
+
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    a {
+      text-decoration: none;
+      color: #0b0b0c;
+      background: linear-gradient(90deg, var(--accent), var(--accent-dark));
+      padding: 10px 0;
+      border-radius: 8px;
+      font-weight: 600;
+      transition: background 0.2s ease;
+    }
+
+    a:hover {
+      background: linear-gradient(90deg, var(--accent-dark), var(--accent));
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <h1>Codezilla</h1>
+    <p>
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed ante
+      commodo, vehicula ex nec, suscipit neque. Donec efficitur ligula id
+      viverra vestibulum. Nulla facilisi. Vivamus ultricies arcu ut feugiat
+      euismod.
+    </p>
+
+    <img src="codezilla-logo1.png" alt="Codezilla Image">
+
+    <div class="links">
+      <a href="#">About Codezilla</a>
+      <a href="#">Our Projects</a>
+      <a href="#">Join Us</a>
+    </div>
+  </div>
+</body>
+</html>
